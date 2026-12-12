@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/wordmark-dark.png">
-    <img src="images/wordmark-light.png" alt="MDNova" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="resources/images/wordmark-dark.png">
+    <img src="resources/images/wordmark-light.png" alt="MDNova" width="360">
   </picture>
 </p>
 
@@ -16,15 +16,13 @@
 
 MDNova is a free desktop application for taking notes in Markdown. Notes are organized in a hierarchy of notes and sub-notes, written in an editor with syntax highlighting, and can be viewed as rendered HTML with a single click. Everything is stored locally in one SQLite database: no account, no cloud, no sync service.
 
-<!--
-Screenshots: save your images in docs/screenshots/ and uncomment this block.
 
 ## Screenshots
 
 | Dark theme | Light theme | Rendered view |
 |---|---|---|
 | ![Dark theme](docs/screenshots/screenshot-1.png) | ![Light theme](docs/screenshots/screenshot-2.png) | ![Rendered HTML view](docs/screenshots/screenshot-3.png) |
--->
+
 
 ## Features
 
@@ -73,7 +71,7 @@ sudo apt install build-essential cmake qt6-base-dev libxkbcommon-dev \
 Build and run:
 
 ```bash
-git clone https://github.com/<your-user>/MDNova.git
+git clone https://github.com/favact/MDNova.git
 cd MDNova
 cmake -S . -B build
 cmake --build build
